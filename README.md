@@ -6,7 +6,7 @@ GPS 교란 대응 관점의 국가별 연구 비교와 인하대학교 연구 �
 
 김강빈 · 문상혁 (인하대학교 산업경영공학과)
 
-[포스터 PDF](poster/poster.pdf) · [수치 점검표](data/number-ledger.csv) · [논문 판정표](data/nav-ai-168-relevance-labels.csv) · [조사 기록](notes) · [AI 협업 프로토콜](guide/01_AI협업_연구동향분석_프로토콜.md)
+[포스터 PDF](poster/poster.pdf) · [수치 점검표](data/number-ledger.csv) · [논문 판정표](data/nav-ai-168-relevance-labels.csv) · [조사 기록](notes) · [분석 방법](guide/ai-assisted-bibliometrics.md)
 
 [![CI](https://github.com/kxngv1n/uam-ai-navigation-trends/actions/workflows/ci.yml/badge.svg)](https://github.com/kxngv1n/uam-ai-navigation-trends/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
@@ -201,7 +201,7 @@ CI는 스크립트 컴파일, 숫자 대조 예시, 점검표 행 수를 매번 
 
 ## AI 도구 활용
 
-분석, 기록, 스크립트, SciVal 브라우저 조작에는 Claude Code를, 팀원의 교차 검토에는 GPT를 썼다. 주제 결정, 해석, 최종 판단, 디자인은 사람이 했다. AI가 지표를 잘못 읽은 경우(Publication share를 FWCI로 읽는 등)는 원본 CSV로 다시 계산해 바로잡았고, 그 기록이 [notes/](notes)에 있다. 작업 방식은 [AI 협업 연구동향분석 프로토콜](guide/01_AI협업_연구동향분석_프로토콜.md)로 정리했다.
+분석, 기록, 스크립트, SciVal 브라우저 조작에는 Claude Code를, 팀원의 교차 검토에는 GPT를 썼다. 주제 결정, 해석, 최종 판단, 디자인은 사람이 했다. AI가 지표를 잘못 읽은 경우(Publication share를 FWCI로 읽는 등)는 원본 CSV로 다시 계산해 바로잡았고, 그 기록이 [notes/](notes)에 있다. 분석 절차와 AI 오류 관리 방법은 [생성형 AI를 활용한 계량서지 분석 방법](guide/ai-assisted-bibliometrics.md)으로 정리했다.
 
 ## 저장소 구성
 
@@ -212,7 +212,7 @@ CI는 스크립트 컴파일, 숫자 대조 예시, 점검표 행 수를 매번 
 ├─ analysis/    분석 스크립트 (토픽 필터, 숫자 대조, 그래프, 근거자료 빌드)
 ├─ tools/       다른 주제에도 쓸 수 있게 일반화한 도구와 예시
 ├─ notes/       조사·검증 기록 58개
-├─ guide/       AI 협업 프로토콜, 프로젝트 규칙 템플릿, 실전 프롬프트
+├─ guide/       AI를 활용한 분석 방법, 프로젝트 규칙 템플릿
 └─ docs/        개발 기록 (작업 저장소의 커밋 57개)
 ```
 
