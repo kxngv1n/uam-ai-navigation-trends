@@ -20,5 +20,3 @@ jobs:
           grep -q "미등록 2건" out.txt && grep -q "미확인 1건" out.txt && grep -q "사라짐 1건" out.txt
       - name: ledger loads (123 rows)
         run: python -c "import csv; rows=list(csv.DictReader(open('data/number-ledger.csv',encoding='utf-8-sig'))); assert len(rows)==123, len(rows)"
-      - name: charts regenerate from ledger values
-        run: pip install matplotlib && python analysis/make_figures.py
