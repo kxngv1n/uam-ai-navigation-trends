@@ -1,0 +1,169 @@
+﻿번호(제목순),연도,유형,제목,Scopus_ID,제목판정,최종판정,초록확인
+1,2025,Conference Review,"12th International Conference on Robot Intelligence Technology and Applications, RiTA 2024",105011946214,학회 논문집 표지 항목,학회 논문집 표지 항목,
+2,2022,Conference Review,"2022 Integrated Communication, Navigation and Surveillance Conference, ICNS 2022",85130704880,학회 논문집 표지 항목,학회 논문집 표지 항목,
+3,2025,Conference Review,"2025 IEEE International Workshop on Metrology for AeroSpace, MetroAeroSpace 2025 - Proceedings",105015515934,학회 논문집 표지 항목,학회 논문집 표지 항목,
+4,2025,Conference Review,"2025 Low-Altitude Economy Forum and International Conference on Low-Altitude Flight Technology and Unmanned Aerial Vehicle Application, LEF and ICLU 2025",105031740972,학회 논문집 표지 항목,학회 논문집 표지 항목,
+5,2023,Conference Review,"27th Congress of the Italian Association of Aeronautics and Astronautics, AIDAA 2023",85185797383,학회 논문집 표지 항목,학회 논문집 표지 항목,
+6,2025,Conference Review,"2nd International Conference on Networks, Communications and Intelligent Computing, NCIC 2024",105023045437,학회 논문집 표지 항목,학회 논문집 표지 항목,
+7,2025,Article,3D RVO-enhanced multi-agent deep reinforcement learning for collision avoidance in urban structured airspace,105007436293,관련,관련,
+8,2022,Conference Paper,A 3D Simulation Platform for Decentralized Decision-Making in Advanced Air Mobility,85135078589,부분 관련,부분 관련,Y
+9,2024,Conference Paper,A Deep Reinforcement Learning-Based Path Planning Algorithm for Urban eVTOL Aircraft,85217254985,관련,관련,
+10,2024,Conference Paper,A Graph-based Adversarial Imitation Learning Framework for Reliable & Realtime Fleet Scheduling in Urban Air Mobility,85203430103,부분 관련,부분 관련,Y
+11,2022,Conference Paper,A Graph-based Reinforcement Learning Framework for Urban Air Mobility Fleet Scheduling,85135247129,부분 관련,부분 관련,Y
+12,2021,Conference Paper,A Machine Learning Based GNSS Performance Prediction for Urban Air Mobility Using Environment Recognition,85122828497,관련,관련,
+13,2022,Conference Paper,A Multi-Agent Reinforcement Learning Approach to Traffic Control at Future Urban Air Mobility Intersections,85123590600,관련,관련,
+14,2022,Conference Paper,A Multi-Agent Reinforcement Learning Approach to Traffic Control at Merging Point of Urban Air Mobility,85135087559,관련,관련,
+15,2021,Conference Paper,A Multi-Criteria Clustering Method for UAS Traffic Management and Urban Air Mobility,85122777645,부분 관련,부분 관련,Y
+16,2025,Conference Paper,A Reinforcement Learning Approach to Quiet and Safe UAM Traffic Management,105001421332,관련,관련,
+17,2024,Article,A reinforcement learning approach to vehicle coordination for structured advanced air mobility,85189544087,관련,관련,
+18,2024,Conference Paper,A Traffic Control Framework for Uncrewed Aircraft Systems,85202901091,부분 관련,관련,Y
+19,2023,Conference Paper,A Vision-Based Approach to Autonomous Landing of an eVTOL Aircraft in GPS-Denied Environments,85178656671,관련,관련,
+20,2025,Article,Adaptive Multiagent Reinforcement Learning Solver for Tactical Conflict Resolution in Diverse Urban Airspace Configurations,105002493994,관련,관련,
+21,2024,Conference Paper,ADVANCED AIR MOBILITY: A SYSTEMS ENGINEERING CHARACTERIZATION OF A COMPLEX OPERATIONAL ENVIRONMENT,85219235194,비해당,비해당,Y
+22,2025,Review,Advances in low-altitude airspace management for uncrewed aircraft and advanced air mobility,105003687050,부분 관련,부분 관련,Y
+23,2025,Article,Aerial Vehicle Detection Using Ground-Based LiDAR,105017238347,부분 관련,관련,Y
+24,2025,Conference Paper,AI-Augmented Hexagonal Voxelization for Scalable Conflict Detection in Urban Air Mobility,105032949759,관련,관련,
+25,2023,Conference Paper,AI-powered vision-aided navigation and ground obstacles detection for UAM approach and landing,85178653637,관련,관련,
+26,2024,Conference Paper,Airspace Research and Development Portfolio Assessment of Urban Air Mobility using Knowledge Graph Data Science,85202995384,비해당,비해당,Y
+27,2025,Conference Paper,AirTaxiSim: A Simulator for Autonomous Air Taxis,105018303710,부분 관련,관련,Y
+28,2025,Conference Paper,AIrTonomy: An Experimental Infrastructure for Next-Generation Autonomous Aerial Vehicles,105017963009,부분 관련,부분 관련,Y
+29,2024,Conference Paper,AirVista: Empowering UAVs with 3D Spatial Reasoning Abilities Through a Multimodal Large Language Model Agent,105001670218,부분 관련,관련,Y
+30,2025,Article,An estimation method for vision-based autonomous landing system for fixed wing aircraft,85207435084,부분 관련,관련,Y
+31,2025,Conference Paper,An Experimental Study of Trojan Vulnerabilities in UAV Autonomous Landing,105033158445,부분 관련,부분 관련,Y
+32,2025,Article,An Improved Multi-Actor Hybrid Attention Critic Algorithm for Cooperative Navigation in Urban Low-Altitude Logistics Environments,105011149692,관련,관련,
+33,2025,Article,An Intelligent Path Planning System for Urban Airspace Monitoring: From Infrastructure Assessment to Strategic Optimization,105009263963,관련,관련,
+34,2023,Conference Paper,Analysis of ground infrastructure and sensing strategies for all-weather approach and landing in Urban Air Mobility,85165705744,부분 관련,관련,Y
+35,2025,Conference Paper,April-Tag Detection via Deep Learning CNN Models,85219509688,부분 관련,관련,Y
+36,2024,Conference Paper,Automating Emergency Landing in Cities with Cognitive Stress Reducing Explanations to Pilot-in-the-Loop,105007303115,관련,관련,
+37,2024,Conference Paper,Autonomous Conflict Resolution in Urban Air Mobility: A DeeMulti-Agent Reinforcement Learning Approach,85203464106,관련,관련,
+38,2024,Conference Paper,Autonomous Landing of eVTOL Vehicles for Advanced Air Mobility via Deep Reinforcement Learning,85197779242,관련,관련,
+39,2023,Conference Paper,Autonomous Landing of eVTOL Vehicles via Deep Q-Networks,85180806673,관련,관련,
+40,2025,Article,CFD-quality nowcasting for urban air mobility with a deep learning-based emulator,105016372802,비해당,비해당,Y
+41,2025,Chapter,Challenges of autonomous systems,105002195557,비해당,비해당,
+42,2021,Conference Paper,Characterizing Effective Navigation Performance of Legacy Aircraft to Enable Reduced Procedural Separation in Support of Advanced Air Mobility,85126765639,비해당,관련,Y
+43,2025,Article,Clustered Federated Reinforcement Learning for Autonomous UAV Control in Air Corridors,105006916319,관련,관련,
+44,2023,Conference Paper,Coarse Grained FLS-based Processor with Prognostic Malfunction Feature for UAM Drones using FPGA,85160674244,비해당,부분 관련,Y
+45,2022,Conference Paper,Collision Avoidance Approach Using Deep Reinforcement Learning,85123273320,관련,관련,
+46,2024,Conference Paper,Collision-Free Takeoff: Preventing Bird Strikes with Aircraft by Tactical Deconfliction under Bird Movement Uncertainty,85203244572,부분 관련,관련,Y
+47,2024,Conference Paper,Complementary PNT with Fusion Artificial Intelligence Link Synchronization Array for eVTOL Systems (FAILSAFESTM),85196707719,관련,관련,
+48,2024,Conference Paper,Conceptualization and Simulation of Advanced Air Mobility (AAM) Operations within Controlled Airspaces of Airports Running Independent Parallel Runway Operations,85203017772,비해당,부분 관련,Y
+49,2025,Conference Paper,Contextualizing the Acoustics of Joby Aviation Aircraft Operations with an Ambient Noise Model,105017966405,비해당,비해당,Y
+50,2024,Conference Paper,Cyber Resiliency and the Implementation of a Host-Based Intrusion Detection System in an Urban Air Mobility Environment,85204176493,비해당,비해당,Y
+51,2023,Conference Paper,Data-Driven Target Tracking of UAS/UAM in Dynamic Environment,85200365897,부분 관련,관련,Y
+52,2021,Conference Paper,Deep learning-based negotiation strategy selection for cooperative conflict resolution in urban air mobility,85100317101,관련,관련,
+53,2025,Article,Deep reinforcement learning approach to autonomous landing of eVTOL vehicles for advanced air mobility,105012382391,관련,관련,
+54,2022,Article,Deep Reinforcement Learning Assisted Spectrum Management in Cellular Based Urban Air Mobility,85147140905,비해당,부분 관련,Y
+55,2025,Article,DeepDispatch: Deep Reinforcement Learning-Based Vehicle Dispatch Algorithm for Advanced Air Mobility,85218410631,부분 관련,부분 관련,Y
+56,2024,Conference Paper,Delay Sensitive Routing in an Aerial and Terrestrial Hybrid Wireless Network via Multi-agent Reinforcement Learning,105000832834,비해당,비해당,Y
+57,2025,Conference Paper,Demand Capacity Balancing Algorithm for Urban Air Mobility Using Multi-Agent Reinforcement Learning,105030027128,관련,관련,
+58,2025,Conference Paper,Demand Capacity Balancing Algorithm for Urban Air Mobility using Multi-agent Reinforcement Learning,105033898872,관련,관련,
+59,2024,Conference Paper,"Design, Optimization, and Flight Testing of a Trajectory Control System for Lift-Plus-Cruise VTOL Aircraft",85204222407,비해당,부분 관련,Y
+60,2024,Conference Paper,Development of New Empirical Rotor Broadband Noise Prediction Models for Urban Air Mobility Applications,85192174538,비해당,비해당,
+61,2023,Conference Paper,Development of Urban Air Mobility (UAM) Vehicles for Ease of Operation,85178505432,비해당,비해당,Y
+62,2021,Article,Distributed deep reinforcement learning for autonomous aerial eVTOL mobility in drone taxi applications,85101361093,부분 관련,관련,Y
+63,2025,Conference Paper,Dynamic modeling of UAV trajectory prediction in an urban environment,105031891588,관련,관련,
+64,2025,Conference Paper,Dynamic Urban Air Mobility Ride-Sharing Trajectory Planning Using Radio Maps and Multi-Source Hybrid Attention Reinforcement Learning,105018461543,관련,관련,
+65,2025,Article,Efficient Twin Migration in Vehicular Metaverses: Multi-Agent Split Deep Reinforcement Learning With Spatio-Temporal Trajectory Generation,105002473857,비해당,비해당,
+66,2025,Article,Eixão-UAM: LLM-assisted iterative design of a low-altitude urban air mobility corridor in Brasilia,105024007347,부분 관련,관련,Y
+67,2025,Conference Paper,Emerging Technologies in Aviation Competency-Based Training and Assessment Framework: The Simulated Air Traffic Control Environment (SATCE) Influence on Communication Competency,85213338062,비해당,부분 관련,Y
+68,2025,Conference Paper,Energy-Efficient Path Planning for Multicopters in Dynamic Wind Conditions Through Deep Reinforcement Learning,105029910404,관련,관련,
+69,2025,Conference Paper,Enhanced Vision-Based Obstacle Sensing During UAM Approach and Landing Operations,105029909952,관련,관련,
+70,2024,Conference Paper,"Ensuring UAV Safety: A Vision-Only and Real-Time Framework for Collision Avoidance Through Object Detection, Tracking, and Distance Estimation",85197472540,관련,관련,
+71,2025,Conference Paper,Evaluation of UAV Path Planning Approaches for Urban Air Mobility,105001573609,부분 관련,관련,Y
+72,2024,Conference Paper,eVTOL Communication and Trajectory Optimization in Low-Altitude Economy,85207659877,부분 관련,관련,Y
+73,2023,Conference Paper,Federated Meta Learning for Visual Navigation in GPS-denied Urban Airspace,85178662194,관련,관련,
+74,2023,Conference Paper,FedWS: Dealing with Heterogeneous Data on Federated Learning,85186492831,비해당,비해당,
+75,2023,Conference Paper,Fragility Impact of RL Based Advanced Air Mobility under Gradient Attacks and Packet Drop Constraints,85181166975,부분 관련,관련,Y
+76,2025,Conference Paper,Gaussian Process Surrogate Models for eVTOL Propeller Aerodynamics,105010333337,비해당,비해당,
+77,2024,Conference Paper,Generative AI-Enabled Sensing and Communication Integration for Urban Air Mobility,85206158143,비해당,비해당,Y
+78,2025,Chapter,Graphene-Based Automated Control Sensors and Systems in Avionics,105041171159,비해당,비해당,
+79,2025,Conference Paper,GraphRAG(Graph-based Retrival Augmented Generation) application in UAM System of systems,105018051860,비해당,비해당,Y
+80,2025,Conference Paper,"Gross Weight, CG Position, and Airspeed Estimation of Large Multicopters for Advanced Air Mobility",105010302804,비해당,부분 관련,Y
+81,2025,Article,Handling qualities assessing of SVO-based eVTOL aircraft through EMG and eye data,105009858296,비해당,부분 관련,Y
+82,2021,Conference Paper,HorizonUAM: Safety and Security Considerations for Urban Air Mobility,85126277601,비해당,부분 관련,Y
+83,2025,Conference Paper,How to Adapt Control Barrier Functions? A Learning-Based Approach with Applications to a VTOL Quadplane,105031910475,부분 관련,부분 관련,Y
+84,2024,Article,Hybrid AI-based 4D trajectory management system for dense low altitude operations and Urban Air Mobility,85201464675,관련,관련,
+85,2025,Article,Hybrid Transformer Based Multi-Agent Reinforcement Learning for Multiple Unpiloted Aerial Vehicle Coordination in Air Corridors,85216245118,관련,관련,
+86,2025,Article,Hydrodynamic performance and maneuverability design for a compound eVTOL configuration based unmanned aerial underwater vehicle,85213732913,비해당,비해당,
+87,2023,Article,Hyper-Local Weather Predictions with the Enhanced General Urban Area Microclimate Predictions Tool,85166320281,비해당,비해당,
+88,2025,Conference Review,"ICNS 2025 - Integrated Communications, Navigation and Surveillance Conference: Integrated CNS: Towards Innovative and Efficient CNS Service Provision",105005194025,학회 논문집 표지 항목,학회 논문집 표지 항목,
+89,2024,Conference Paper,Improving Autonomous Separation Assurance through Distributed Reinforcement Learning with Attention Networks,85189617004,관련,관련,
+90,2024,Article,Integrated Conflict Management for UAM with Strategic Demand Capacity Balancing and Learning-Based Tactical Deconfliction,85182922181,관련,관련,
+91,2021,Conference Paper,Integrated Emergency Self-Landing Method for Autonomous UAS in Urban Aerial Mobility,85124193192,관련,관련,
+92,2024,Conference Paper,Integrating Artificial Intelligence and Control Barrier Function Concepts for a Safe and Scalable Collision Avoidance Model in Small Unmanned Aircraft Systems,85193934214,관련,관련,
+93,2025,Article,Intelligent 5G-Aided UAV Positioning in High-Density Environments Using Neural Networks for NLOS Mitigation,105009076365,관련,관련,
+94,2024,Article,Intelligent Spectrum and Airspace Resource Management for Urban Air Mobility Using Deep Reinforcement Learning,85209664730,부분 관련,관련,Y
+95,2023,Article,Intelligent Spectrum Management for Future Aeronautical Communications,85147225190,비해당,부분 관련,Y
+96,2025,Article,Introducing digital air-traffic controllers for urban-air mobility to ensure safe and energy-efficient flight operations,105001088150,관련,관련,
+97,2024,Conference Paper,Knowledge Distillation-Based Learning Model Propagation for Urban Air Mobility,85206144056,비해당,부분 관련,Y
+98,2022,Conference Paper,Lessons Learned From Human Operator Intervention for Ai Navigation and Flight Management Systems,85130695119,부분 관련,부분 관련,Y
+99,2024,Conference Paper,"Lift-plus-Cruise Aircraft Modeling, Guidance, Adaptive Control,and Flight Simulation",85203025551,비해당,부분 관련,Y
+100,2025,Conference Paper,Local Wind Vector Measurements using Multirotor Urban Air Vehicle for the Simulation of Wind Fields in Urban Areas via Factorized Fourier Neural Operator,105001167813,비해당,부분 관련,Y
+101,2025,Article,Low-Noise Path Planning for Urban Drone Missions: Acoustic Ray Tracing and DDPG Algorithm,105014174426,관련,관련,
+102,2021,Conference Paper,Lstm-based spatial encoding: Explainable path planning for time-variant multi-agent systems,85099848448,관련,관련,
+103,2025,Conference Paper,Machine Learning Based Digital Inline Holography for Real-Time Particle Characterization of Supercooled Water Droplets and Ice Crystals Pertinent to AAM Icing Awareness Improvement,105018122175,비해당,비해당,
+104,2022,Conference Paper,Machine Learning Based Visual Navigation System Architecture for Aam Operations with A Discussion on its Certifiability,85130755641,관련,관련,
+105,2022,Conference Paper,Machine Learning Verification and Safety for Unmanned Aircraft – A Literature Study,85123440569,부분 관련,부분 관련,Y
+106,2024,Article,Machine Learning-Based Environment-Aware GNSS Integrity Monitoring for Urban Air Mobility,85210258043,관련,관련,
+107,2024,Article,Mamba-VNPS: A Visual Navigation and Positioning System with State-Selection Space,85210239779,관련,관련,
+108,2021,Conference Paper,Metamodelling techniques for propeller array far-field noise,85117402092,비해당,비해당,
+109,2024,Article,Method on Efficient Operation of Multiple Models for Vision-Based In-Flight Risky Behavior Recognition in UAM Safety and Security,85201730493,비해당,비해당,Y
+110,2024,Conference Paper,MODEL-SI: Modeling and Simulation - Multi-fidelity surrogate model of an eVTOL for certification,85194177445,비해당,비해당,
+111,2025,Conference Paper,Modeling and Analysis of Collision Avoidance with ACAS Xu in Verse for the GUAM Lift + Cruise Model,86000031290,부분 관련,관련,Y
+112,2024,Conference Paper,Modeling the Cascading Impact of Off-Nominal Disruptions in Urban Air Mobility Operating Environment,85203134026,비해당,부분 관련,Y
+113,2023,Conference Paper,Multi-agent Reinforcement Learning-Based UAS Control for Logistics Environments,85140454754,관련,관련,
+114,2025,Article,Multi-Hop RIS-Aided Learning Model Sharing for Urban Air Mobility,105001059422,비해당,비해당,
+115,2024,Article,NEFELI: A deep-learning detection and tracking pipeline for enhancing autonomy in advanced air mobility,85206639436,부분 관련,관련,Y
+116,2025,Conference Paper,Next-Gen AI-Driven Cybersecurity Framework for Flying Taxis with Intrusion Detection and Secure Command Validation,105042082244,비해당,비해당,
+117,2024,Conference Paper,Off-nominal event analysis in autonomous flights based on explainable artificial intelligence,85192217199,부분 관련,부분 관련,Y
+118,2024,Conference Paper,Offline-MARL based Demand and Capacity Balancing Technique in ATM and UTM,105014909732,관련,관련,
+119,2025,Conference Paper,Optimization-Guided Exploration of Advanced Air Mobility Congestion Management Strategies with Stochastic Demands,105031916195,부분 관련,부분 관련,Y
+120,2024,Conference Paper,"Overview of an Exploratory, Multi-Pilot Simulation Study of Early eVTOL Operations at Non-Towered Vertiports",85202993889,비해당,부분 관련,Y
+121,2023,Conference Paper,Performance Enhancement of Low-Cost INS/GPS Navigation System Operating in Urban Environments,85196726080,부분 관련,관련,Y
+122,2022,Article,Perspectives on Securing the Transportation System,85144673360,비해당,비해당,
+123,2025,Conference Paper,Physics-Informed Neural Networks for Trajectory Prediction and Uncertainty Quantification in Urban Air Mobility,105018043891,관련,관련,
+124,2024,Conference Paper,Position Uncertainty Reduction in Visual-Inertial Navigation Systems Using Multi-ML Error Compensation,105012771881,관련,관련,
+125,2025,Conference Paper,Predicting UAV-to-UAV Communication Signal Strength in Cluttered Environments,105029903015,비해당,비해당,
+126,2024,Conference Paper,Predictive Workload Model for Air Traffic Controllers During UAM Operations,85211233136,부분 관련,부분 관련,Y
+127,2025,Article,Probabilistic Mission Design for Neuro-Symbolic Unmanned Aircraft Systems,105017608406,부분 관련,부분 관련,Y
+128,2025,Article,R-YOLO: Enhancing Takeoff/Landing Safety in UAM Vertiports With Deep Learning Model,105005795205,부분 관련,관련,Y
+129,2025,Article,Real-Time Intelligent Landing-Management Under Urban Unpredictable Operations,105002053717,관련,관련,
+130,2024,Article,Real-Time On-the-Fly Motion Planning for Urban Air Mobility via Updating Tree Data of Sampling-Based Algorithms Using Neural Network Inference,85183388263,관련,관련,
+131,2023,Conference Paper,Real-time on-the-fly Motion planning via updating tree data of RRT* using Neural network inference,85183434748,관련,관련,
+132,2023,Conference Paper,Real-Time Optimal Route Planning by Deep Reinforcement Learning and Validation with Flight Test,85198267061,관련,관련,
+133,2024,Chapter,Reinforcement learning approaches for urban air mobility/navigation and traffic control systems,85203324743,관련,관련,
+134,2025,Article,Reinforcement-Learning-Driven Integrated Detection and Mitigation of UAV GPS Spoofing Attacks,105008403011,관련,관련,
+135,2025,Conference Paper,Research on air vehicles and urban air mobility technologies and standards,85216927038,비해당,비해당,
+136,2023,Conference Paper,Robust Attitude Control for PAVs using DNN with Exponentially Stabilizing Control Lyapunov Functions,85166679641,부분 관련,부분 관련,Y
+137,2023,Conference Paper,RODAD: Resilience Oriented Decentralized Anomaly Detection for Urban Air Mobility Networks,85160641039,부분 관련,부분 관련,Y
+138,2024,Conference Paper,Rolling Horizon Demand Capacity Balancing in UAM: Integrating Machine Learning for Conflict Resolution,85203196825,관련,관련,
+139,2023,Conference Paper,ROSIS: Resilience Oriented Security Inspection System against False Data Injection Attacks,85160521084,비해당,비해당,
+140,2025,Conference Paper,RUL Prediction of Lithium-ion Battery Based on Meta-Learning Under Small Samples,105031091023,비해당,비해당,
+141,2025,Article,Runtime monitoring of operational design domain to safeguard machine learning components,105015724077,부분 관련,부분 관련,Y
+142,2024,Conference Paper,Safe to Takeoff: Strategic Deconfliction with Bird Flight Track Predictions to Prevent Bird Strikes with Aircraft,85203292513,부분 관련,관련,Y
+143,2022,Article,Scalable Autonomous Separation Assurance With Heterogeneous Multi-Agent Reinforcement Learning,85125312926,관련,관련,
+144,2024,Article,Self-organized free-flight arrival for urban air mobility,85200983033,부분 관련,관련,Y
+145,2024,Conference Paper,Self-Supervised Tight Coupling of GNSS with Neural Radiance Fields for UAV Navigation,105012738876,관련,관련,
+146,2022,Conference Paper,Semantic Segmentation-based Vision-enabled Safe Landing Position Estimation Framework,85123619137,관련,관련,
+147,2022,Conference Paper,SimUAM: A Toolchain to Integrate Ground and Air to Evaluate Urban Air Mobility's Impact on Travel Behavior,85135216650,비해당,비해당,
+148,2025,Article,Simulation and Flight Test of a UAM Scaled Model Using a CNN-based Modular Precision Landing System,85214986241,관련,관련,
+149,2025,Article,Survey of Unified Representation Technology of Multi-dimensional Information for Low Altitude Intelligent Network,105007499076,비해당,비해당,
+150,2024,Conference Paper,TADAD: Trust AI-based Decentralized Anomaly Detection for Urban Air Mobility Networks at Tactical Edges,85196787932,부분 관련,부분 관련,Y
+151,2025,Chapter,The Role of Immersive Technologies in the Design of eVTOL Simulators,105031294069,비해당,비해당,
+152,2025,Article,"Toward Realization of Low-Altitude Economy Networks: Core Architecture, Integrated Technologies, and Future Directions",105013875929,비해당,비해당,
+153,2024,Conference Paper,Towards a Generalized SDK for a Programmable Drones-as-a-Service,105001593825,비해당,비해당,
+154,2025,Article,Towards Planning Urban Air Mobility (UAM) Landing Trajectories in Emergencies,85217386479,부분 관련,관련,Y
+155,2024,Conference Paper,Tradeoffs When Considering Deep Reinforcement Learning for Contingency Management in Advanced Air Mobility,85203284260,관련,관련,
+156,2025,Conference Paper,Tradeoffs When Considering Deep Reinforcement Learning for Contingency Management in Advanced Air Mobility: Risk Reduction to Populated Areas,105018052466,관련,관련,
+157,2023,Conference Paper,Traffic Navigation for Urban Air Mobility with Reinforcement Learning,85140476283,관련,관련,
+158,2024,Conference Paper,Transformer-Based Multi-Agent Reinforcement Learning for Multiple Unmanned Aerial Vehicle Coordination in Air Corridors,85202435481,관련,관련,
+159,2024,Article,UAM Autonomous Guidance Control Command Generation Through Deep-learning-based Aircraft Marshalling Recognition,85185216320,관련,관련,
+160,2024,Book,"Urban air mobility: Intelligent, safe and sustainable systems for future transportation",85203358304,비해당,비해당,
+161,2025,Article,Urban and regional Air Mobility (URAM) and relocation decisions in the United States: Insights from a machine learning-supported path analysis,105005602476,비해당,비해당,
+162,2025,Conference Paper,Using Agents to Evaluate Performance and Ambiguity of Decentralized Advanced Air Mobility Operating Practices,105018084319,부분 관련,관련,Y
+163,2024,Conference Paper,Using Large Language Models to Automate Flight Planning Under Wind Hazards,85211223737,관련,관련,
+164,2025,Article,Variable Action Set-Based Monte Carlo Tree Search Algorithm for AAV Autonomous Collision Avoidance,105001081928,관련,관련,
+165,2023,Conference Paper,Vision-aided approach and landing through AI-based vertiport recognition,85165623704,관련,관련,
+166,2024,Conference Paper,Vision-Aided Navigation for UAM Approach to Vertiports with Multiple Landing Pads,85197413498,관련,관련,
+167,2024,Conference Paper,WHAT-IF SCENARIO ANALYSIS OF REGIONAL AIR MOBILITY OPERATIONS IN SOUTH KOREA,85208793308,비해당,비해당,
+168,2023,Article,Wireless-Enabled Asynchronous Federated Fourier Neural Network for Turbulence Prediction in Urban Air Mobility (UAM),85151571673,부분 관련,부분 관련,Y

@@ -1,0 +1,124 @@
+﻿value,keyword,section,source,metric,evidence_file,status_1117,recheck_1118
+7.7배,,II·요약·결론,SciVal Benchmarking UAM_AI_NAV_2021 연도별,9→69편,G54_Bench_…_1117.png,✅ 11/17,✅ 11/18 동일 (Benchmarking 9·14·23·53·69)
+168편,,전체,SciVal RA 289298 Summary,Scholarly Output 2021–2025,G54_Bench_…_1117.png,✅ 11/17,✅ 11/18 동일
+168,,표,SciVal RA 289298 Summary,Scholarly Output,G55_Bench_…_1117.png,✅ 11/17,✅ 11/18 동일
+5.3배,,II·요약,SciVal 검색(항법 전체 76→404),계산값,Claude_SciVal_검증보고_STEP01-06_1106.md,✅ 11/06 (재확인 안 함),
+"1,068",,I·II,SciVal 검색(항법 전체 AI 조건 없음),Scholarly Output 2021–2025,Claude_SciVal_검증보고_STEP01-06_1106.md,✅ 11/06 (재확인 안 함),
+"1,068편",,II,SciVal 검색(항법 전체),Scholarly Output,Claude_SciVal_검증보고_STEP01-06_1106.md,✅ 11/06 (재확인 안 함),
+11.8%,,II,계산값(9/76),AI 비중 2021,STEP01-06_1106.md,✅ 11/06,
+17.1%,,II,계산값(69/404),AI 비중 2025,STEP01-06_1106.md,✅ 11/06,
+4.4%,,II,계산값,AI 비중 증가폭 2023,원고_Ⅱ_세계동향_1113.md,✅ 11/13,
+0.2%,,II,계산값,AI 비중 증가폭 2025,원고_Ⅱ_세계동향_1113.md,✅ 11/13,
+21편,1→21,II,SciVal Keyphrases RA 289298,항공교통관제 2021→2025,G03_RA01_Keyphrases50.xlsx,✅ 11/07,✅ 11/18 동일 (Keyphrases 1·6·4·12·21)
+15편,1→15,II,SciVal Keyphrases,교통관리,G03_RA01_Keyphrases50.xlsx,✅ 11/07,✅ 11/18 동일 (1·2·2·8·15)
+13편,공역 1→,II,SciVal Keyphrases,공역,G03_RA01_Keyphrases50.xlsx,✅ 11/07,✅ 11/18 동일 (1·1·1·3·13)
+13편,강화학습,II·IV,SciVal Keyphrases 표,Reinforcement Learning 1·5·6·9·13,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일 (1·5·6·9·13)
+17편,인공지능,IV,SciVal Keyphrases 표,Artificial Intelligence,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+1.24,,II·III·그림10,SciVal Benchmarking UAM_AI_NAV_2021,FWCI 중앙값,G55_Bench_…_1117.png,✅ 11/17,"✅ 11/18 동일 (Benchmarking FWCI median, Median: true)"
+72,,II,SciVal Topics RA 289298,토픽 수,G24_RA01_Topics72.xlsx,✅ 11/17 (72 Topics 화면),
+100편,,II,G24 엑셀 계산,유망 영역 편수 합,G24_RA01_Topics72.xlsx (11/07),✅ 11/17 계산,
+20,토픽,II,G24 엑셀 계산,Prom≥80·FWCI<1 토픽 수,G24_RA01_Topics72.xlsx (11/07),✅ 11/17 계산,
+39편,,II,G24 엑셀 계산,해당 영역 편수 합,G24_RA01_Topics72.xlsx (11/07),✅ 11/17 계산,
+80,Prominence,II,교안 기준선,Prominence 80,교안,✅,
+45%,,II,SciVal 저널 분류 계산(31/69),학술지 비중 2025,원고_Ⅱ_세계동향_1113.md,🔍 11/13 기록,✅ 11/18 재계산 31/69 (Article 30+Review 1; 2025 편수 69 오늘 화면 동일)
+49%,,II,SciVal Journal quartiles,2025 Q1 비중,원고_Ⅱ_세계동향_1113.md,🔍 11/13 기록,✅ 11/18 Journal quartiles 2025 Q1 21/43=48.8%
+4배,,II,계산값(45/11),학술지 비중 증가,—,✅ 계산,
+24,공통,II,G03·G29 키워드 50개 교집합,공통 키워드 수,C27 제작기록,✅ 11/07,
+50,상위,II,SciVal Keyphrases,상위 50개,G03·G29,✅,
+124편,,전체,SciVal RA 289314 UAM_NAVJAM_ALL_2021,Scholarly Output,G54·G55 (11/17),✅ 11/17,✅ 11/18 동일 (Benchmarking 4·13·11·25·71)
+124,,표,SciVal RA UAM_NAVJAM_ALL_2021,Scholarly Output,G55_Bench_…_1117.png,✅ 11/17,✅ 11/18 동일
+71편,,II·IV,SciVal Benchmarking 교란 124 연도별,2025,G54 (11/17),✅ 11/17,✅ 11/18 동일
+2.8배,,II·IV,계산값(71/25),교란 연구 증가,G54 (11/17),✅ 11/17,✅ 11/18 동일 (71/25)
+17편,,전체,SciVal RA 289313 UAM_AI_NAVJAM_v2_2021,Scholarly Output,G51·G55 (11/17),✅ 11/17,✅ 11/18 동일 (Benchmarking 1·1·4·4·7)
+17,,표,SciVal RA 289313,Scholarly Output,G55 (11/17),✅ 11/17,✅ 11/18 동일
+10편,,IV,124편 초록 전수 판정,관련 AI 연구,교란대응AI_기법지도_1109.md,✅ 11/09 (판정값),
+107편,,IV,계산값(124−17),17편 밖,재현율_민감도점검_1108.md,✅,
+1.35,,IV·그림10,SciVal Benchmarking UAM_AI_NAVJAM_v2_2021,FWCI 중앙값,G55 (11/17),✅ 11/17,✅ 11/18 동일 (Benchmarking FWCI median)
+0.47,,IV·그림10,SciVal Benchmarking UAM_NAVJAM_ALL_2021,FWCI 중앙값,G55 (11/17),✅ 11/17 (11/07은 0.49),✅ 11/18 동일 (Benchmarking FWCI median)
+2.9배,,IV,계산값(1.35/0.47),FWCI 중앙값 비,G55 (11/17),✅ 11/17,✅ 11/18 동일 (1.35/0.47)
+18편,,III,SciVal PS UAM_PS_KR_NAV_2021_25 Summary,Scholarly Output,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+3위,,III·요약,SciVal Countries RA 289298,한국 순위(미 86·중 20·한 18),11/17 Countries 표,✅ 11/17,✅ 11/18 동일 (미 86·중 20·한 18)
+86편,,III,SciVal Countries RA 289298,미국,11/17 Countries 표,✅ 11/17,✅ 11/18 동일
+20편,중국,III,SciVal Countries RA 289298,중국,11/17 Countries 표,✅ 11/17,✅ 11/18 동일
+0.70,,III,SciVal PS KR Summary,FWCI 중앙값,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+1.78,,III,SciVal PS KR Summary,FWCI 평균,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+1.98,,III,SciVal RA 289298 Summary,FWCI 평균,11/17 화면 텍스트,✅ 11/17,
+33.3%,,III,SciVal Benchmarking 히트맵,한국 상위 10% 저널,G50 (11/13),✅ 11/13,✅ 11/18 동일 (PS KR Summary)
+34.1%,,III,SciVal Benchmarking 히트맵,세계 상위 10% 저널,G50 (11/13),✅ 11/13,✅ 11/18 동일 (RA Summary)
+11.1%,,III,SciVal Benchmarking 히트맵,한국 상위 10% 피인용,G50 (11/13),✅ 11/13,✅ 11/18 동일 (PS KR Summary)
+24.4%,,III,SciVal Benchmarking 히트맵,세계 상위 10% 피인용,G50 (11/13),✅ 11/13,✅ 11/18 동일 (RA Summary)
+0.98,,III,SciVal Benchmarking 연도별,한국 2025 FWCI 중앙값,G43 (11/12),(정정 11/18: 전 1.01) ✅ 11/12,✅ 갱신 11/18 변경 → 0.98 (Benchmarking FWCI median 한국 2025)
+0.99,,III,SciVal Benchmarking 연도별,세계 2025 FWCI 중앙값,G43 (11/12),(정정 11/18: 전 1.08) ✅ 11/12,✅ 갱신 11/18 변경 → 0.99 (Benchmarking FWCI median 세계 2025)
+38.9%,,III,SciVal PS KR Collaboration,국제 협력 비율,G56 (11/17),✅ 11/17,✅ 11/18 동일
+19.3%,,III,SciVal RA 289298 Collaboration,국제 협력 비율(11/17 화면 19.2%),G56 (11/17),⚠️ 화면 19.2% vs 히트맵 19.3% (반올림 차이 확인),"✅ 11/18 확정 19.3%: Collaboration·Summary 화면은 19.2%, 31/161=19.25% 반올림 19.3%, 그림 7 히트맵(Benchmarking)과 일치 → 포스터 19.3% 유지"
+5.6%,,III·V,SciVal PS KR Collaboration,산학 공동출판,G56 (11/17),✅ 11/17,✅ 11/18 동일 (1/18)
+13.1%,,III,SciVal RA 289298 Collaboration,산학 공동출판,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+3.18,,III·그림8,SciVal PS KR Collaboration,국제 협력 FWCI 평균,G56 (11/17),✅ 11/17,✅ 11/18 동일
+1.05,,III·그림8,SciVal PS KR Collaboration,국내 협력만 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일
+0.76,,III·그림8,SciVal PS KR Collaboration,기관 내만 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일
+2.62,,III·그림8,SciVal RA 289298 Collaboration,국제 협력 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일
+2.26,,III·그림8,SciVal RA 289298 Collaboration,국내 협력만 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일
+1.75,,III·그림8,SciVal RA 289298 Collaboration,기관 내만 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일
+31편,,그림8,SciVal RA 289298 Collaboration,국제 협력 편수,G56 (11/17),✅ 11/17,✅ 11/18 동일
+56편,,그림8,SciVal RA 289298 Collaboration,국내 협력 편수,G56 (11/17),✅ 11/17,✅ 11/18 동일
+68편,,그림8,SciVal RA 289298 Collaboration,기관 내 편수,G56 (11/17),✅ 11/17,✅ 11/18 동일
+0.99,,그림8,계산값(0.76−1.75),,—,✅,
+781편,,III,SciVal RA GNSS_AI_2021,Scholarly Output,G33 (11/09),(정정 11/18: 전 780편) ✅ 11/09,✅ 갱신 11/18 변경 → 781편 (GNSS_AI_2021 Summary)
+781,,I,SciVal RA GNSS_AI_2021,Scholarly Output,G33 (11/09),(정정 11/18: 전 780) ✅ 11/09,✅ 갱신 11/18 변경 → 781
+29편,,III,SciVal GNSS_AI_2021 Countries,한국,G33 (11/09),✅ 11/09,✅ 11/18 동일
+5위,,III,SciVal GNSS_AI_2021 Countries,한국 순위,G33 (11/09),✅ 11/09,✅ 11/18 동일 (중274·미127·인63·독37·한29)
+1.14,,III,SciVal GNSS_AI_2021 Countries,중국 FWCI,G33 (11/09),(정정 11/18: 전 1.13) ✅ 11/09,✅ 갱신 11/18 변경 → 1.14 (중국 FWCI)
+1.34,1.34로,III,SciVal GNSS_AI_2021 Countries,한국 FWCI,G33 (11/09),✅ 11/09,✅ 11/18 동일
+473편,,III·I,SciVal RA 289090 UAM_AI_2021,Scholarly Output,기준일작업_1107.md,✅ 11/07,✅ 11/18 동일
+21,Cranfield,III,SciVal Institutions RA 289090,Cranfield 편수,G47·G48 (11/12),✅ 11/12,✅ 11/18 동일
+1.61,,III,SciVal Institutions,Cranfield FWCI,G48 (11/12),(정정 11/18: 전 1.58) ✅ 11/12,✅ 갱신 11/18 변경 → 1.61 (Cranfield FWCI)
+11,건국대,III,SciVal Institutions(국내),건국대 편수,G28 (11/07),✅ 11/07,✅ 11/18 동일
+1.02,,III,SciVal Institutions(국내),건국대 FWCI,G28 (11/07),(정정 11/18: 전 1.03) ✅ 11/07,✅ 갱신 11/18 변경 → 1.02 (건국대 FWCI)
+0.70,,III,SciVal Institutions(국내),청주대 FWCI,G28 (11/07),(정정 11/18: 전 0.71) ✅ 11/07,✅ 갱신 11/18 변경 → 0.70 (청주대 FWCI)
+0.07,,III,SciVal Institutions(국내),인하대 FWCI,G28 (11/07),✅ 11/07,✅ 11/18 동일 (인하대 1편)
+18위,,III·V,SciVal Institutions(국내),인하대 공동 18위,G28 (11/07),✅ 11/07,
+6위,,V·요약,SciVal Institutions RA 289090 기간 2026,인하대 세계 공동 6위(4편),G17 (11/07),✅ 11/07 (2026 진행 중),"✅ 11/18 동일 (2026 Institutions: 인하대 4편, 난양공대 4편과 공동 6위)"
+5.55,,V,SciVal 논문 단위(PLANS 2025),논문 FWCI,심층재분석_유리한인사이트_1112.md,(정정 11/18: 전 5.69) 🔍 11/12 기록 (화면 재확인 필요),✅ 갱신 11/18 변경 → 5.55 (SciVal T.35446 Inha 논문 목록 FWCI 열; Scopus 문헌 화면은 5.81)
+4%,인용 상위,V,SciVal 논문 단위(T-ITS 2026),인용 96퍼센타일,심층재분석_유리한인사이트_1112.md,🔍 재확인 필요,✅ 11/18 Scopus 문헌 화면 96th percentile (인용 4회; SciVal FWCI 3.88)
+578건,,I,외부(국토부 자료·국가안보전략연구원 재인용),2024년 1–8월,웹조사_훅출처.md,✅ 출처,
+533건,,I,외부,북한 발신,웹조사_훅출처.md,✅ 출처,
+39건,,I,외부,2023년,웹조사_훅출처.md,✅ 출처,
+0편,,전체,124편 초록 전수 판정 + Scopus S1·S2,위치 신뢰도→판단 AI / UAM 적용 등,교란대응AI_기법지도_1109.md · Scopus교차검증_0편_1112.md,✅ 11/17 (판정값),
+1위,국내 1위,III·V,SciVal Institutions(국내·2026),국내 순위,G17·G28,✅,✅ 11/18 동일 (2026 국내 2위 그룹 충남대·경희대·서울대 3편)
+6위,세계 공동,V,SciVal Institutions 2026,인하대 세계 공동 6위,G17 (11/07),✅ 11/07 (2026 진행 중),✅ 11/18 동일 (2026 Institutions)
+3위,세계 3위,III·요약,SciVal Countries RA 289298,한국 순위,11/17 Countries 표,✅ 11/17,✅ 11/18 동일
+5위,세계 5위,III·결론,SciVal GNSS_AI_2021 Countries,한국 순위,G33 (11/09),✅ 11/09,✅ 11/18 동일
+2.0,,II·IV·참고,FAA ConOps v2.0 · EASA AI Roadmap 2.0,문서 판번호(무시),—,무시,
+25,–,전체,연도 축약(2024–25 · 2021–25),무시,—,무시,
+10%,상위,III,"지표명 ""상위 10%""",무시,—,무시,
+31,/69,II,학술지 31편/2025년 69편,SciVal 저널 분류,원고_Ⅱ_세계동향_1113.md,🔍 11/13 기록,✅ 11/18 재계산 (Article 30+Review 1)
+69,31/,II,2025년 논문 수,SciVal Benchmarking,G54,✅ 11/17,✅ 11/18 동일
+2002,,참고,서지(무시),—,—,무시,
+57%,,I,168편 전수 판정(제목·초록),관련 비율 91/161,항법AI_168편_전수판정_1118.csv,✅ 11/18 판정값,✅ 11/18 신규
+91편,,I,168편 전수 판정(제목·초록),관련 편수,항법AI_168편_전수판정_1118.csv,✅ 11/18 판정값,✅ 11/18 신규
+78%,,I,168편 전수 판정(제목·초록),관련+부분 125/161,항법AI_168편_전수판정_1118.csv,✅ 11/18 판정값,✅ 11/18 신규
+16.91,,III·그림8,SciVal RA 289298 Summary › Publications with Highest FWCI 1위,Toward Realization of Low-Altitude Economy Networks FWCI,보강탐색_숨은보석_1118.md,✅ 11/18 화면 (11/07 엑셀 16.61),✅ 11/18 화면 (11/07 엑셀 16.61)
+0.89,,III·그림8,계산값 (3.18×7−16.91)/6,"한국 국제협력 1편 제외 평균, 반올림 범위 0.886–0.898",보강탐색_숨은보석_1118.md,✅ 11/18 계산,✅ 11/18 계산
+27편,,V,SciVal Inha › Topic Cluster TC.736 At Home Institution,2021–2025 Scholarly Output,인하대고리_전수탐색_1118.md,✅ 11/18 화면,✅ 11/18 화면
+0편,교란 연구는,IV-4,SciVal Topics RA 289298·289314,강화학습 T.17438·T.496 + 충돌회피 T.9856 토픽의 124편 상위 50 토픽 내 편수 (168편은 21),토픽겹침_공동체분리_1118.md,✅ 11/18 화면,✅ 11/18 화면
+1.06,,III,계산값: G04 원본 엑셀(11/07 FWCI) + 168편 전수 판정,한국 관련 12편 FWCI 중앙값,민감도분석_관련91편_1118.md,✅ 11/18 계산,✅ 11/18 계산
+1.38,,III,계산값: G04 원본 엑셀(11/07 FWCI) + 168편 전수 판정,세계 관련 91편 FWCI 중앙값,민감도분석_관련91편_1118.md,✅ 11/18 계산,✅ 11/18 계산
+473,,I 표,SciVal RA 289090 Summary,Scholarly Output,수치동결_재조회_1118.md,✅ 11/18 화면,✅ 11/18 화면
+"4,480",,I 표,SciVal RA 291003 GNSS_JAM_ALL_2021 Summary,Scholarly Output 2021–2025,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면,✅ 11/18 화면
+"4,480편",,I·IV,SciVal RA 291003,Scholarly Output,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면,✅ 11/18 화면
+30,중,II,G24 엑셀 계산,Prom≥80·FWCI≥1 토픽 수,G24_RA01_Topics72.xlsx,✅ 11/17 계산,✅ 11/17 계산
+11%,,II,SciVal 저널 분류 계산(1/9),학술지 비중 2021,수치동결_재조회_1118.md,✅ 11/18 재계산,✅ 11/18 재계산
+21편,세계 1위,III,SciVal Institutions RA 289090,Cranfield 편수,수치동결_재조회_1118.md,✅ 11/18 화면,✅ 11/18 화면
+0.78,,IV,SciVal Benchmarking FWCI median GNSS_AI_2021,Overall 2021–2025,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면·Export,✅ 11/18 화면·Export
+0.56,,IV,SciVal Benchmarking FWCI median GNSS_JAM_ALL_2021,Overall 2021–2025,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면·Export,✅ 11/18 화면·Export
+1.4배,,IV,계산값 0.78/0.56,,AI프리미엄_큰표본검증_1118.md,✅ 11/18 계산,✅ 11/18 계산
+43편,분위,II,SciVal Journal quartiles 차트 데이터,2025 분위 있는 출판물 21+11+9+2,수치동결_재조회_1118.md,✅ 11/18 화면,✅ 11/18 화면
+2.14,,III,계산값 (2.62×31−16.91)/30,세계 국제협력 1편 제외 평균,보강탐색_숨은보석_1118.md,✅ 11/18 계산,✅ 11/18 계산
+20편,교란 관련,III,29편 제목 판정(11/09),한국 GNSS 교란 AI 중 교란 관련,추가검색_2026신호_UAV범위_1109.md,✅ 11/09 판정값,✅ 11/09 판정값
+11편,국내 1위,III,SciVal Institutions RA 289090,건국대 편수,수치동결_재조회_1118.md,✅ 11/18 화면,✅ 11/18 화면
+2위,국내,III,SciVal Institutions RA 289090,청주대 국내 2위(6편),수치동결_재조회_1118.md,✅ 11/18 화면,✅ 11/18 화면
+69편,9편에서,II,SciVal Benchmarking UAM_AI_NAV_2021,2025년 편수,수치동결_재조회_1118.md,✅ 11/18 계산,✅ 11/18 계산
+122편,최근 2년,II,계산값: 2024 53편 + 2025 69편,168편 중 최근 2년,수치동결_재조회_1118.md,✅ 11/18 계산,✅ 11/18 계산
+72.6%,전체의,II,계산값: 122/168,최근 2년 비중,수치동결_재조회_1118.md,✅ 11/18 계산,✅ 11/18 계산
+5.3%p,17.1%로,II,계산값: 17.1% − 11.8%,AI 비중 증가폭,수치동결_재조회_1118.md,✅ 11/18 계산,✅ 11/18 계산
+0.79,,표3,SciVal RA 289298 Collaboration,단독 저자 FWCI,G56 (11/17),✅ 11/17,✅ 11/18 동일

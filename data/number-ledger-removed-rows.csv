@@ -1,0 +1,50 @@
+﻿value,keyword,section,source,metric,evidence_file,status_1117,recheck_1118
+13,강화학습 1→,캡션,SciVal Keyphrases 표,Reinforcement Learning,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+17,인공지능 2→,캡션,SciVal Keyphrases 표,Artificial Intelligence 2·5·8·17·17,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일 (2·5·8·17·17)
+30,유망,II,G24 엑셀 계산,Prom≥80·FWCI≥1 토픽 수,G24_RA01_Topics72.xlsx (11/07),✅ 11/17 계산,
+11%,2021년,II,SciVal 저널 분류 계산(1/9),학술지 비중 2021,원고_Ⅱ_세계동향_1113.md,🔍 11/13 기록,✅ 11/18 재계산 1/9 (G04 원본 엑셀 Publication type=Article; 2021 편수 9 오늘 화면 동일)
+1.5배,,표4,계산값(1.26/0.86),FWVI 비,G55 (11/17),✅ 11/17,✅ 11/18 동일
+2.05,,III,비행시험 3편 판정 + SciVal FWCI,3편 중앙값,심층재분석_유리한인사이트_1112.md,✅ 11/12 (판정값),
+1.27,,III,계산값,나머지 165편 중앙값,심층재분석_유리한인사이트_1112.md,✅ 11/12,
+1.80,,III,계산값,한국 비행시험 2편,심층재분석_유리한인사이트_1112.md,✅ 11/12,
+0.63,,III,계산값,한국 나머지 16편,심층재분석_유리한인사이트_1112.md,✅ 11/12,
+16편,나머지,III,계산값(18−2),,—,✅,
+16.7%,,III,SciVal Views,한국 조회 상위 10%,G22 (11/07),🔍 11/07,✅ 11/18 동일 (PS KR Views: 3 (16.7%) top 10% most viewed)
+23.8%,,III,SciVal Views,세계 조회 상위 10%,G22 (11/07),(정정 11/18: 전 24.7%) 🔍 11/07,✅ 갱신 11/18 변경 → 23.8% (RA Views Worldwide top 10% most viewed)
+1.21,−1.21,표3,계산값(1.05−2.26),,—,✅,
+11편,건국대,III,SciVal Institutions,건국대,G28 (11/07),✅ 11/07,✅ 11/18 동일
+21편,Cranfield,III,SciVal Institutions,Cranfield,G48 (11/12),✅ 11/12,✅ 11/18 동일
+23건,,I,외부,2022년,웹조사_훅출처.md,✅ 출처,
+1위,Cranfield,III,SciVal Institutions,세계 1위,G48,✅,✅ 11/18 동일
+7위,,III,SciVal Institutions,건국대 세계 공동 7위,G48,✅ 11/12,"✅ 11/18 동일 (건국대 11편, NASA Glenn·Langley·RMIT와 공동 7위)"
+18,11/,III,날짜 표기(무시),—,—,무시,
+11,/18,III,날짜 표기(무시),—,—,무시,
+17,~,바닥글,날짜 표기(무시),—,—,무시,
+13,강화학습 1→,캡션,SciVal Keyphrases 표,Reinforcement Learning,11/17 화면 텍스트,✅ 11/17,✅ 11/18 동일
+27,T-ITS,참고,서지(무시),—,—,무시,
+125편,,I,168편 전수 판정(제목·초록),관련+부분 편수,항법AI_168편_전수판정_1118.csv,✅ 11/18 판정값,✅ 11/18 신규
+1.51,,III·표4,SciVal Benchmarking UAM_AI_NAV_2021,FWVI,G55 (11/17),✅ 11/17,✅ 11/18 동일 (RA Views Worldwide 1.51)
+1.21,FWVI,III,SciVal Views RA 289298 4단계,한국 FWVI,G22 (11/07),🔍 11/07 (재확인 필요),"✅ 11/18 동일 (PS KR Views 1.21, RA Views South Korea 1.21)"
+87,,I,표본 30편 판정,UAM×AI 정확도 하한,기준일작업_1107.md,✅ 11/07 (판정값),
+90%,,I,표본 30편 판정,UAM×AI 정확도 상한,기준일작업_1107.md,✅ 11/07,
+87,–90%,I,표본 30편 판정,UAM×AI 정확도 하한,기준일작업_1107.md,✅ 11/07,
+1954,,머리글,교표 연도,비수치(무시),—,무시,
+80%,AI 중심,I,표본 30편 판정(11/07),UAM×AI 473편 AI 중심 정확도,기준일작업_1107.md 0절,✅ 11/07 판정값,✅ 11/07 판정값
+69편,9→,II,SciVal Benchmarking UAM_AI_NAV_2021,2025 Scholarly Output,G54_Bench_…_1117.png,✅ 11/17,✅ 11/18 동일
+30편,표본,I,,,,✅,
+1.26,,IV·그림10,SciVal Benchmarking UAM_AI_NAVJAM_v2_2021,FWVI,G55 (11/17),✅ 11/17,✅ 11/18 동일 (Benchmarking FWVI)
+0.86,,IV·그림10,SciVal Benchmarking UAM_NAVJAM_ALL_2021,FWVI,G55 (11/17),✅ 11/17,✅ 11/18 동일 (Benchmarking FWVI)
+16,Purdue,III,SciVal Institutions,Purdue 편수,G48 (11/12),✅ 11/12,✅ 11/18 동일
+1.71,,III,SciVal Institutions,Purdue FWCI,G48 (11/12),(정정 11/18: 전 1.74) ✅ 11/12,✅ 갱신 11/18 변경 → 1.71 (Purdue FWCI)
+15,NASA Ames,III,SciVal Institutions,NASA Ames 편수,G48 (11/12),✅ 11/12,✅ 11/18 동일
+1.84,,III,SciVal Institutions,NASA Ames FWCI,G48 (11/12),(정정 11/18: 전 1.81) ✅ 11/12,✅ 갱신 11/18 변경 → 1.84 (NASA Ames FWCI)
+13,MIT,III,SciVal Institutions,DLR·MIT 편수,G48 (11/12),✅ 11/12,✅ 11/18 동일 (DLR 13·MIT 13)
+1위,한국 1위,III,SciVal Institutions,건국대,G48,✅,✅ 11/18 동일
+1.07,,IV,SciVal Benchmarking FWVI GNSS_AI_2021,Overall,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면·Export,✅ 11/18 화면·Export
+0.83,,IV,SciVal Benchmarking FWVI GNSS_JAM_ALL_2021,Overall,AI프리미엄_큰표본검증_1118.md,✅ 11/18 화면·Export,✅ 11/18 화면·Export
+161편,,I,168편 전수 판정(제목·초록),논문 수(표지 7건 제외),항법AI_168편_전수판정_1118.csv,✅ 11/18 판정값,✅ 11/18 신규
+5.7배,,I,계산값: 관련 91편 2021 6편→2025 34편,G04 엑셀 + 전수 판정,민감도분석_관련91편_1118.md,✅ 11/18 계산,✅ 11/18 계산
+12,IoT J,참고,서지(무시),—,—,무시,
+18,IoT J,참고,서지(무시),—,—,무시,
+14,IEEE Access,참고,서지(무시),—,인하대고리_전수탐색_1118.md,무시,무시
+31,ICROS,참고,서지(무시),—,인하대고리_전수탐색_1118.md,무시,무시
