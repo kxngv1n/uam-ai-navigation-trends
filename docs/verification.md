@@ -117,4 +117,4 @@ SciVal은 값을 주기적으로 다시 계산한다. 2026-11-18을 기준일로
 | 2025년 FWCI 중앙값(한국 / 세계) | 1.01 / 1.08 | 0.98 / 0.99 |
 | 인하대 LEO PNT 논문의 FWCI | 5.69 | 5.55 |
 
-본문에 사용한 수치 123개는 [수치 점검표](../data/number-ledger.csv)에 출처 화면, 확인 상태, 재조회 결과와 함께 기록했다. 원고를 수정할 때마다 [`check_numbers.py`](../tools/check_numbers.py)로 원고와 점검표를 대조했다.
+포스터에 사용한 수치는 [수치 점검표](../data/number-ledger.csv)의 123개 항목에 출처 화면, 확인 상태, 재조회 결과와 함께 기록했다. 원고를 수정할 때마다 [`check_numbers.py`](../tools/check_numbers.py)로 원고와 점검표를 대조했다.
