@@ -11,12 +11,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: scripts compile
+      - name: Compile scripts
         run: python -m py_compile analysis/*.py tools/*.py
-      - name: number check catches the planted problems
-        working-directory: tools
+      - name: Recompute published figures from the public data
+        run: python analysis/reproduce.py --check
+      - name: Number checker reports the seeded problems
         run: |
-          python check_numbers.py 원고_예시.txt 수치점검표_예시.csv | tee out.txt
+          python tools/check_numbers.py tools/examples/manuscript.txt tools/examples/ledger.csv | tee out.txt
           grep -q "미등록 2건" out.txt && grep -q "미확인 1건" out.txt && grep -q "사라짐 1건" out.txt
-      - name: ledger loads (123 rows)
-        run: python -c "import csv; rows=list(csv.DictReader(open('data/number-ledger.csv',encoding='utf-8-sig'))); assert len(rows)==123, len(rows)"
+      - name: Data files have the documented number of rows
+        run: |
+          python - <<'PY'
+          import csv
+          expected = {
+              "data/nav-ai-168-relevance-labels.csv": 168,
+              "data/number-ledger.csv": 123,
+              "data/number-ledger-removed-rows.csv": 49,
+          }
+          for path, n in expected.items():
+              with open(path, encoding="utf-8-sig") as f:
+                  rows = len(list(csv.DictReader(f)))
+              assert rows == n, (path, rows, n)
+          PY
