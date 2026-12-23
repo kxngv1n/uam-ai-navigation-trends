@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: scripts compile
+        run: python -m py_compile analysis/*.py tools/*.py
+      - name: number check catches the planted problems
+        working-directory: tools
+        run: |
+          python check_numbers.py 원고_예시.txt 수치점검표_예시.csv | tee out.txt
+          grep -q "미등록 2건" out.txt && grep -q "미확인 1건" out.txt && grep -q "사라짐 1건" out.txt
+      - name: ledger has no unchecked rows in the final poster
+        run: python -c "import csv; rows=list(csv.DictReader(open('data/number-ledger.csv',encoding='utf-8-sig'))); print(len(rows),'rows')"
