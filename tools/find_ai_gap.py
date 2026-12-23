@@ -1,30 +1,33 @@
 #!/usr/bin/env python3
-"""SciVal 토픽 필터: AI 토픽 5.2만 개를 로컬에서 걸러서 상위 결과만 출력해요.
+"""SciVal 토픽 표를 조건에 따라 선별한다.
 
-데이터 (기본 경로: 이 스크립트 옆 data/ 폴더)
-- OSTP_AI_Topics_byProminence.csv : US OSTP AI Research Area의 토픽 표 (2021-2025)
-    ai     = 토픽 안 AI 논문 수 (Scholarly Output)
-    share  = 토픽 안 AI 비중 % (Publication share)
-    growth = AI 비중의 증감 % (Publication Share growth)  ※ 논문 수 증가율이 아니에요
-    fwci   = AI 논문의 FWCI
-    prom   = Prominence percentile
-- Inha_AllTopics_raw.csv : 인하대 토픽 전체 (inha = 인하대 편수, inha_fwci). AI 논문만 센 값이 아니에요.
+Research Area의 토픽 표(약 5만 2천 행)를 로컬에서 처리하고 상위 결과만 출력한다.
 
-예시
-  # AI 공백: 최상위 토픽인데 AI 비중이 낮은 곳
-  python3 find_ai_gap.py --min-prom 99.3 --max-share 4 --min-growth 60
+입력(기본 경로: tools/data/)
+  OSTP_AI_Topics_byProminence.csv   US OSTP: Artificial Intelligence의 토픽 표(2021-2025)
+      ai      토픽에 속한 AI 논문 수(Scholarly Output)
+      share   토픽에서 AI 논문이 차지하는 비중, %(Publication share)
+      growth  AI 비중의 증감, %(Publication Share growth). 논문 수 증가율이 아니다.
+      fwci    AI 논문의 FWCI
+      prom    Prominence 백분위
+  Inha_AllTopics_raw.csv            기관의 전체 토픽 표(선택)
+      inha, inha_fwci  기관의 토픽 전체 논문 수와 FWCI. AI 논문만 집계한 값이 아니다.
 
-  # 방법 A: 인하대가 잘하는데 AI가 비어 있는 곳
-  python3 find_ai_gap.py --min-inha 5 --min-inha-fwci 1.5 --max-share 8 --sort inha_fwci
+사용 예
+  # 주목도가 높고 AI 비중이 낮으며 빠르게 증가하는 토픽
+  python3 tools/find_ai_gap.py --min-prom 99.3 --max-share 4 --min-growth 60
 
-  # 키워드로 찾기 (정규식, 대소문자 무시)
-  python3 find_ai_gap.py --include "ship|maritime|port" --min-prom 95
+  # 기관의 실적은 있으나 AI 비중이 낮은 토픽
+  python3 tools/find_ai_gap.py --min-inha 5 --min-inha-fwci 1.5 --max-share 8 --sort inha_fwci
 
-  # 특정 토픽만 보기
-  python3 find_ai_gap.py --ids T.8329 T.2841 T.1131
+  # 키워드 검색(정규식, 대소문자 구분 없음)
+  python3 tools/find_ai_gap.py --include "ship|maritime|port" --min-prom 95
+
+  # 지정한 토픽만 출력
+  python3 tools/find_ai_gap.py --ids T.8329 T.2841 T.1131
 
   # 결과를 CSV로 저장
-  python3 find_ai_gap.py --max-share 5 --out /tmp/result.csv
+  python3 tools/find_ai_gap.py --max-share 5 --out /tmp/result.csv
 """
 import argparse
 import csv
@@ -33,9 +36,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_DIR = os.path.join(HERE, "data")  # 이 폴더의 data/에 SciVal CSV 두 개를 넣어요
+DEFAULT_DIR = os.path.join(HERE, "data")
 
-# 사용자 제외 조건(생명·의료, 흔한 재난·환경, 에너지, 반도체, 교육 등)과 지난 수상작 주제
+# 기본 제외 분야: 생명·의료, 재난·환경, 에너지, 반도체, 교육. --no-preset으로 해제한다.
 PRESET_EXCLUDE = (
     r"bio|gene|genom|protein|cell|cancer|tumor|disease|patient|clinic|medic|health|hospital|surg|"
     r"drug|pharma|therap|diagnos|cardi|heart|stroke|brain|neur|alzheimer|parkinson|diabet|obes|"
@@ -45,7 +48,7 @@ PRESET_EXCLUDE = (
     r"energy|power system|grid|solar|photovolt|wind|battery|lithium|hydrogen|electroly|water splitting|"
     r"semiconductor|transistor|wafer|digital twin|education|student|learning analytics|mental|depress|"
     r"microplastic|plastic|PFAS|perfluoro|biosensor|blood-brain|heat island|"
-    r"catalys|carbon dioxide|CO2|oxygen reduction|oxygen evolution"  # 엘스비어 강연 실습 예시(AI×촉매·CO2)
+    r"catalys|carbon dioxide|CO2|oxygen reduction|oxygen evolution"  # 촉매
 )
 
 
@@ -57,7 +60,7 @@ def num(s, cast=float):
 
 
 def load_scival_table(path):
-    """SciVal export: 메타데이터 몇 줄 뒤에 'Topic,Topic Number,...' 헤더가 나와요."""
+    """SciVal 내려받기 파일을 읽는다. 머리글은 메타데이터 행 다음의 'Topic,Topic Number,...' 행이다."""
     with open(path, encoding="utf-8-sig") as f:
         rows = list(csv.reader(f))
     start = next(i for i, r in enumerate(rows) if r and r[0] == "Topic" and len(r) > 1 and r[1] == "Topic Number")
@@ -80,24 +83,24 @@ def load_scival_table(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data-dir", default=DEFAULT_DIR)
-    ap.add_argument("--ids", nargs="+", help="이 토픽 ID만 출력 (다른 필터 무시)")
-    ap.add_argument("--min-ai", type=int, default=30, help="AI 논문 수 최소 (기본 30)")
+    ap.add_argument("--ids", nargs="+", help="지정한 토픽 ID만 출력(다른 조건은 무시)")
+    ap.add_argument("--min-ai", type=int, default=30, help="AI 논문 수의 최솟값(기본 30)")
     ap.add_argument("--max-ai", type=int)
-    ap.add_argument("--min-share", type=float, help="토픽 안 AI 비중 %% 최소")
-    ap.add_argument("--max-share", type=float, help="토픽 안 AI 비중 %% 최대")
-    ap.add_argument("--min-growth", type=float, help="AI 비중 증감 %% 최소")
-    ap.add_argument("--max-growth", type=float, help="AI 비중 증감 %% 최대 (음수면 AI가 빠져나가는 토픽)")
-    ap.add_argument("--min-id", type=int, help="토픽 번호 최소 (번호가 클수록 최근에 생긴 토픽)")
-    ap.add_argument("--min-fwci", type=float, help="AI 논문 FWCI 최소")
-    ap.add_argument("--min-prom", type=float, default=95, help="Prominence 최소 (기본 95)")
-    ap.add_argument("--min-inha", type=int, help="인하대 토픽 편수 최소")
-    ap.add_argument("--min-inha-fwci", type=float, help="인하대 토픽 FWCI 최소")
+    ap.add_argument("--min-share", type=float, help="AI 비중(%%)의 최솟값")
+    ap.add_argument("--max-share", type=float, help="AI 비중(%%)의 최댓값")
+    ap.add_argument("--min-growth", type=float, help="AI 비중 증감(%%)의 최솟값")
+    ap.add_argument("--max-growth", type=float, help="AI 비중 증감(%%)의 최댓값(음수이면 AI 비중이 줄어드는 토픽)")
+    ap.add_argument("--min-id", type=int, help="토픽 번호의 최솟값(번호가 클수록 최근에 생성된 토픽)")
+    ap.add_argument("--min-fwci", type=float, help="AI 논문 FWCI의 최솟값")
+    ap.add_argument("--min-prom", type=float, default=95, help="Prominence의 최솟값(기본 95)")
+    ap.add_argument("--min-inha", type=int, help="기관의 토픽 논문 수 최솟값")
+    ap.add_argument("--min-inha-fwci", type=float, help="기관의 토픽 FWCI 최솟값")
     ap.add_argument("--include", help="토픽 이름에 포함할 정규식")
-    ap.add_argument("--exclude", help="토픽 이름에서 뺄 정규식 (프리셋에 추가)")
-    ap.add_argument("--no-preset", action="store_true", help="기본 제외 목록을 끄기")
+    ap.add_argument("--exclude", help="토픽 이름에서 제외할 정규식(기본 제외 분야에 추가)")
+    ap.add_argument("--no-preset", action="store_true", help="기본 제외 분야를 적용하지 않음")
     ap.add_argument("--sort", default="growth",
                     choices=["growth", "growth_asc", "share", "ai", "fwci", "prom", "inha", "inha_fwci"],
-                    help="정렬 기준 (share는 오름차순, 나머지는 내림차순)")
+                    help="정렬 기준(share는 오름차순, 나머지는 내림차순)")
     ap.add_argument("--limit", type=int, default=40)
     ap.add_argument("--out", help="결과 CSV 저장 경로")
     a = ap.parse_args()
@@ -118,7 +121,7 @@ def main():
         rows = [d for d in rows if d["id"] in want]
         missing = want - {d["id"] for d in rows}
         if missing:
-            print("OSTP AI 표에 없는 토픽:", ", ".join(sorted(missing)), file=sys.stderr)
+            print("토픽 표에 없는 ID:", ", ".join(sorted(missing)), file=sys.stderr)
     else:
         inc = re.compile(a.include, re.I) if a.include else None
         excl_parts = ([] if a.no_preset else [PRESET_EXCLUDE]) + ([a.exclude] if a.exclude else [])
@@ -163,7 +166,7 @@ def main():
         return format(v, spec) if v is not None else "-"
 
     print(f"조건에 맞는 토픽 {total}개 (상위 {len(rows)}개 표시, 정렬: {key})")
-    print("  ※ growth = 토픽 안 AI 비중의 증감(논문 수 증가 아님) · inha = 인하대 토픽 전체 편수(AI만 센 값 아님)")
+    print("  growth: 토픽 내 AI 비중의 증감(논문 수 증가율이 아님), inha: 기관의 토픽 전체 논문 수(AI 논문만 집계한 값이 아님)")
     print(f"{'ID':8} {'AI편':>5} {'AI비중%':>7} {'비중증감%':>8} {'FWCI':>5} {'Prom':>6} {'인하':>4} {'인하F':>5}  토픽")
     for d in rows:
         print(f"{d['id']:8} {fmt(d['so'],'5d')} {fmt(d['share'],'7.1f')} {fmt(d['growth'],'8.0f')} "
