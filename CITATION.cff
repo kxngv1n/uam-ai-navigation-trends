@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "이 연구를 인용하는 경우 아래 정보를 사용해 주세요."
+type: dataset
+title: "도심항공교통(UAM) 안전운항을 위한 AI 항법 기술 연구 동향 분석: GPS 교란 대응 관점의 국가별 연구 비교와 인하대학교 연구 방향"
+authors:
+  - family-names: Kim
+    given-names: Kangbin
+    alias: kxngv1n
+    affiliation: "Department of Industrial Engineering, Inha University"
+  - family-names: Moon
+    given-names: Sanghyuk
+    affiliation: "Department of Industrial Engineering, Inha University"
+version: 1.0.0
+date-released: "2026-12-23"
+repository-code: "https://github.com/kxngv1n/uam-ai-navigation-trends"
+keywords:
+  - urban air mobility
+  - GNSS interference
+  - artificial intelligence
+  - navigation
+  - bibliometrics
+  - SciVal
