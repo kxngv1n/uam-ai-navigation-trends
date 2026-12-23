@@ -1,0 +1,1 @@
+SciVal에서 받은 OSTP_AI_Topics_byProminence.csv (필수)와 Inha_AllTopics_raw.csv (선택)를 이 폴더에 넣어요. 자세한 건 ../README.md
