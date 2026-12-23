@@ -25,8 +25,8 @@ GPS 교란 대응 관점의 국가별 연구 비교와 인하대학교 연구 �
 
 ## 1. 연구 배경
 
-<p align="center"><img src="figures/poster/fig01-gps-jamming-reports.png" alt="[그림 1] 국내 항공기 GPS 교란 접수 건수 (국가안보전략연구원, 2024 재인용)" width="45%"></p>
-<p align="center"><sub>[그림 1] 국내 항공기 GPS 교란 접수 건수 (국가안보전략연구원, 2024 재인용)</sub></p>
+<p align="left"><img src="figures/poster/fig01-gps-jamming-reports.png" alt="[그림 1] 국내 항공기 GPS 교란 접수 건수 (국가안보전략연구원, 2024 재인용)" width="45%"></p>
+<p align="left"><sub>[그림 1] 국내 항공기 GPS 교란 접수 건수 (국가안보전략연구원, 2024 재인용)</sub></p>
 
 외부의 재밍·스푸핑과 도심 건물에 의한 신호 차폐·반사는 원인은 다르지만 모두 위치 정보의 신뢰도를 낮춘다. ICAO 제42차 총회(2025)는 북한·러시아발 GNSS 간섭을 규탄했다. K-UAM 상용화 목표가 2028년이므로, 신호 이상을 알아차리는 단계부터 안전운항 판단까지 이어지는 항법 기술은 상용화 전에 검증이 필요하다.
 
